@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+    color: #1a1a1a;
+}
+
+.header {
+    background-color: #b30000;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+
+.slogan {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+}
+
+.breaking {
+    background-color: #e60000;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.news-card {
+    background-color: #f9f9f9;
+    padding: 25px;
+    border-left: 6px solid #b30000;
+}
+
+.news-card h2 {
+    color: #b30000;
+    margin-top: 0;
+}
+
+.date {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.news-card p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.image-box {
+    position: relative;
+    margin: 20px 0;
+    border: 2px solid #b30000;
+    background-color: #000;
+}
+
+.image-box img {
+    width: 100%;
+    display: block;
+    filter: blur(3px);
+}
+
+.confidential {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(179, 0, 0, 0.9);
+    color: white;
+    padding: 5px 10px;
+    font-weight: bold;
+    font-size: 12px;
+    z-index: 2;
+}
+
+.footer {
+    background-color: #b30000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 13px;
+}
